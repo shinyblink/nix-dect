@@ -1,0 +1,3 @@
+{
+  omm = import ./omm.nix;
+}
