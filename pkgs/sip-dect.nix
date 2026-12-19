@@ -14,8 +14,8 @@ pkgsi686Linux.stdenv.mkDerivation rec {
   pname = "omm";
   version = "9.2-HF04JK24";
 
-  src = let name = "SIP-DECT-${version}.bin"; requireFile {
-    inherit name;
+  src = requireFile rec {
+    name = "SIP-DECT-${version}.bin";
     sha256 = "0c4m8abz63lmc0h2yrhbr4y7y1hahbhxpdx6vh6nhp0pvkl9amdx";
 
     message = ''
@@ -54,9 +54,6 @@ pkgsi686Linux.stdenv.mkDerivation rec {
     # get only the required bins
     mv ./bin/ics $out/bin
     mv ./bin/SIP-DECT $out/bin
-
-    bash ${./patch_omm.sh} $out/bin/SIP-DECT
-    mv $out/bin/SIP-DECT.patched $out/bin/SIP-DECT
 
     # move all lib files
     mv ./lib $out
