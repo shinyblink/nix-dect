@@ -15,4 +15,6 @@ in
   // {
     # shortcuts
     inherit (pkgs) omm;
+    inherit (pkgs) ommstats;
+    inherit (pkgs) rfpproxy;
   }

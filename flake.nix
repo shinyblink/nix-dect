@@ -31,7 +31,10 @@
 
     packages = forAllSystems (system: {
       default = nixpkgsFor.${system}.omm;
+      inherit (nixpkgsFor.${system}) mitel-api;
       inherit (nixpkgsFor.${system}) omm;
+      inherit (nixpkgsFor.${system}) ommstats;
+      inherit (nixpkgsFor.${system}) rfpproxy;
     });
 
     nixosModules = import ./modules;
