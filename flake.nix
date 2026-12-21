@@ -1,5 +1,5 @@
 {
-  description = "vifino's Nix repository - nix geht!";
+  description = "Telephony stuff";
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   outputs = {
     self,
