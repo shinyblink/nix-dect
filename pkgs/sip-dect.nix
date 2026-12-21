@@ -10,12 +10,13 @@
   rpmextract,
   pkgsi686Linux,
 }:
-pkgsi686Linux.stdenv.mkDerivation rec {
+pkgsi686Linux.stdenv.mkDerivation (finalAttrs: {
   pname = "omm";
   version = "9.2-HF04JK24";
 
-  src = requireFile rec {
-    name = "SIP-DECT-${version}.bin";
+
+  src = let name = "SIP-DECT-${finalAttrs.version}.bin"; in requireFile {
+    inherit name;
     sha256 = "0c4m8abz63lmc0h2yrhbr4y7y1hahbhxpdx6vh6nhp0pvkl9amdx";
 
     message = ''
@@ -64,4 +65,4 @@ pkgsi686Linux.stdenv.mkDerivation rec {
 
     # TODO: Is 600.dnld needed?
   '';
-}
+})
