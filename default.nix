@@ -14,6 +14,7 @@ in
   }
   // {
     # shortcuts
+    inherit (pkgs) mitel-api;
     inherit (pkgs) omm;
     inherit (pkgs) ommstats;
     inherit (pkgs) rfpproxy;
