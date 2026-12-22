@@ -35,6 +35,7 @@
       inherit (nixpkgsFor.${system}) omm;
       inherit (nixpkgsFor.${system}) ommstats;
       inherit (nixpkgsFor.${system}) rfpproxy;
+      inherit (nixpkgsFor.${system}) dahdi-linux;
     });
 
     nixosModules = import ./modules;

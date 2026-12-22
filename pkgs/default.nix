@@ -1,7 +1,7 @@
-final: prev:
-let
+final: prev: let
   inherit (final) callPackage;
 in {
+  dahdi-linux = final.linuxPackages.callPackage ./dahdi-linux.nix {};
   omm = callPackage ./sip-dect.nix {};
   mitel-api = callPackage ../pkgs/mitel-api.nix {};
   ommstats = callPackage ./ommstats.nix {};
