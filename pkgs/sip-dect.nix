@@ -10,7 +10,7 @@
   rpmextract,
   pkgsi686Linux,
 }:
-pkgsi686Linux.stdenv.mkDerivation (finalAttrs: {
+pkgsi686Linux.stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "omm";
   version = "9.2-HF04JK24";
 
