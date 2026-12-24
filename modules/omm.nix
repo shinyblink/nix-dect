@@ -8,7 +8,7 @@
 in {
   options.nix-event.omm = with lib; {
     enable = mkEnableOption "Mitel Open Mobility Manager (OMM)";
-    package = mkPackageOption pkgs "sip-dect" {};
+    package = mkPackageOption pkgs "omm" {};
   };
 
   config = lib.mkIf cfg.enable {

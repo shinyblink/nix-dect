@@ -38,5 +38,9 @@
     });
 
     nixosModules = import ./modules;
+
+    checks = forAllSystems (system: {
+      smoke = nixpkgsFor.${system}.callPackage ./tests/smoke.nix { inherit (self) nixosModules; };
+    });
   };
 }
